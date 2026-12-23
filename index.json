@@ -4,28 +4,28 @@
   "iso": "SO",
   "name": "Somalia"
  },
- "at": "2026-12-09T17:23:29Z",
+ "at": "2026-12-23T11:43:04Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 26435,
+ "count": 26440,
  "parts": [
   {
    "file": "places/part-0001.json",
    "count": 15075,
-   "bytes": 899753,
+   "bytes": 899768,
    "south": -1.8344,
-   "north": 2.5185
+   "north": 2.5172
   },
   {
    "file": "places/part-0002.json",
-   "count": 11360,
-   "bytes": 760044,
-   "south": 2.5187,
+   "count": 11365,
+   "bytes": 760346,
+   "south": 2.5184,
    "north": 11.9875
   }
  ],
- "bytes": 1659797,
+ "bytes": 1660114,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -36,15 +36,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 10068,
-    "bytes": 666364,
+    "bytes": 666365,
     "south": -1.6599,
     "north": 11.9665
    }
   ],
-  "bytes": 666364
+  "bytes": 666365
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:43:04Z",
+  "count": 65,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-so",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 10198
+ "cells": 10202
 }
